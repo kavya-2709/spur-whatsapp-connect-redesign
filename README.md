@@ -2,6 +2,12 @@
 
 A redesign of the WhatsApp connect step in Spur's onboarding (`use.spurnow.com/app/onboarding`), built as a working React prototype on Spur's own design tokens.
 
+- **Live prototype:** https://kavya-2709.github.io/spur-whatsapp-connect-redesign/
+- **Design (Figma):** https://www.figma.com/design/NrBgStFOaqPDtEiES7aD0N
+- **Before vs after:** [COMPARISON.md](COMPARISON.md)
+
+Run locally:
+
 ```
 npm install
 npm run dev
