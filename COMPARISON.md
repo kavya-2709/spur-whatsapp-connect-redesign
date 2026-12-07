@@ -20,21 +20,18 @@
 
 ## The new flow (this prototype)
 
-**One screen.** Left: one question in the owner's words. Right: their exact plan, which updates as soon as they pick.
+**One screen.** Left: one question in the owner's words. Right: their plan, which updates as soon as they pick. Each plan is about 35 words and has the same shape: title + time, optional "Do this first", two "You'll need" tiles, three "How it goes" icons, one green reassurance line, and the button.
 
-| New answer (left) | Plan shown instantly (right) | What changed |
-|---|---|---|
-| **WhatsApp Business app** · *Most stores* | "Link your WhatsApp Business app" · 3 min · Same number. Steps: Facebook → number and code → scan QR. Green: "Your phone keeps working." Amber: "Open the app once every 14 days." The full list of app changes is folded under "What else changes in the app". | Positive first, honest second. Same facts as the old screen, ordered by what matters to the owner. |
-| **Regular WhatsApp** | "Switch to WhatsApp Business first" · 5 min. Step 1 is flagged *Do this first*. The button stays disabled until they tick "I've installed WhatsApp Business". | Gets its own path. Nobody starts a Meta signup that will fail. |
-| **A tool like Wati or Interakt** | "Move your number from Wati" · No downtime. Tool chips (Wati, Interakt, AiSensy…) personalise every line. Step 1: "Turn off the WhatsApp PIN" (two-step verification, explained in brackets). | Brands recognise their tool by name instead of "API provider". |
-| **Not on WhatsApp yet** | "Start fresh with a new number" · Fewest limits. Step 1: "Check you're an admin on Facebook", shown **before** they open Meta. | The requirement that used to fail inside the Meta popup is now visible up front. |
+| New answer | Do this first | You'll need | How it goes | Reassurance |
+|---|---|---|---|---|
+| **WhatsApp Business app** (most stores) | — | Your phone · Facebook login | Log in to Facebook → Enter the code → Scan QR | Keep replying from your phone. Customers see no change. *(Details behind "What changes in the app")* |
+| **Regular WhatsApp** | Install WhatsApp Business with this number | Your phone · Facebook login | same as above | Your chats and contacts come with you. |
+| **A tool like Wati or Interakt** (pick your tool) | Turn off the WhatsApp PIN in Wati | Phone for SMS · Facebook login | Log in → Enter the code → Number moves | Same number, same chats. No downtime. |
+| **Not on WhatsApp yet** | — | A new SIM · Facebook admin | Log in → Add store details → Verify number | The simplest setup, with no app limits. |
 
-**Design system on this screen:**
-- **Blue strip** under the top bar: ₹100 credits + 14-day trial + no card. One place, always visible.
-- **Green notes**: what stays the same. **Amber notes and "Do this first" tags**: things to know or do beforehand. **Blue step icons**: normal steps.
-- **Icons with meaning**: the app icons themselves (WhatsApp vs WhatsApp Business "B"), a dashboard icon for Wati-type tools, a SIM card for a new number; and in the steps, the Facebook logo, a key (code), a QR code, a lock (PIN).
-- **The WhatsApp phone preview stays**, smaller, as the empty state of the right panel. Before choosing, it shows what customers will get. After choosing, the panel shows the plan.
-- **Closing the Facebook window early** shows "nothing changed, your answer is saved" and the button becomes "Try again with Facebook".
+**Colour roles:** blue = offer strip, selection, main button · amber = do this first · green = what stays the same.
+**Help:** "Book a call" sits below a divider on the left as a quiet last option.
+**Facebook window closed early:** "Facebook closed early. Nothing changed." The button becomes "Try again with Facebook".
 
 ## Count
 
@@ -42,7 +39,8 @@
 |---|---|---|
 | Screens before Facebook opens | 2 | 1 |
 | Technical words a brand must understand to choose | "API provider", "Direct Meta signup", "migrates" | none |
-| Requirements visible before choosing / before Facebook | no / partly (inside the accordion) | yes / yes |
+| Requirements visible before Facebook opens | partly (inside the accordion, screen 2) | yes, as two tiles |
+| Words to read on the most common path | ~150 (limits list + recommendation + accordion) | ~35 |
 | Path for regular WhatsApp users | footnote | its own path |
 | First thing shown on the most common path | "Some limits from Meta" | "Your phone keeps working" |
 
